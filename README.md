@@ -1,4 +1,4 @@
-# 📱 FoodTrack - Smart Campus Canteen Mobile Application
+# FoodTrack - Smart Campus Canteen Mobile Application
 
 > **Project Based Learning (PjBL) - Proyek UAS Pemrograman Mobile**  
 > **Skema A: 1 Project Besar (Minggu 4 – 16)**  
@@ -6,7 +6,7 @@
 
 ---
 
-## 🌟 Tentang FoodTrack
+## Tentang FoodTrack
 
 **FoodTrack** adalah aplikasi mobile inovatif berbasis **Flutter** dan **Firebase (Firestore & Auth)** yang dirancang untuk mendigitalisasi ekosistem kantin kampus. Aplikasi ini menyelesaikan antrean fisik yang panjang dengan memfasilitasi pemesanan makanan secara online dengan model **Self-Pickup (Ambil di Tempat)**. 
 
@@ -17,11 +17,11 @@ Aplikasi ini mendukung **3 Peran Pengguna (Multi-Role)** secara dinamis yang ter
 
 ---
 
-## 📐 Arsitektur Sistem & Alur Kerja
+## Arsitektur Sistem & Alur Kerja
 
 Aplikasi ini mengadopsi **Clean Architecture** yang terintegrasi secara real-time lewat Firebase Cloud Firestore Streams.
 
-### 🔄 Multi-Role Transaction & Management Sequence
+### Multi-Role Transaction & Management Sequence
 
 Diagram berikut menunjukkan bagaimana ketiga aktor (Pembeli, Pedagang, dan Admin) berinteraksi dengan database Firestore secara real-time:
 
@@ -64,7 +64,7 @@ sequenceDiagram
 
 ---
 
-## 🛠️ Tech Stack & Library Utama
+## Tech Stack & Library Utama
 
 Aplikasi dibangun menggunakan teknologi modern cross-platform:
 *   **Framework Utama:** [Flutter](https://flutter.dev/) (versi 3.x)
@@ -79,7 +79,7 @@ Aplikasi dibangun menggunakan teknologi modern cross-platform:
 
 ---
 
-## 📁 Struktur Folder Project (Clean Architecture)
+## Struktur Folder Project (Clean Architecture)
 
 Arsitektur aplikasi terbagi dengan rapi untuk memisahkan logika UI (Presentation), Model (Data), dan Service (Backend):
 
@@ -117,7 +117,7 @@ foodtruck/
 
 ---
 
-## 🚀 Fitur Utama & Keunggulan Realistis
+## Fitur Utama & Keunggulan Realistis
 
 Aplikasi ini didesain agar terasa seperti produk komersial nyata (**Premium & Production-Ready**) guna memenuhi nilai tertinggi dalam kriteria penilaian UAS:
 
@@ -143,7 +143,7 @@ Aplikasi ini didesain agar terasa seperti produk komersial nyata (**Premium & Pr
 
 ---
 
-## 💻 Panduan Menjalankan Project
+## Panduan Menjalankan Project
 
 ### Prasyarat
 1.  [Flutter SDK](https://docs.flutter.dev/get-started/install) telah terinstal di komputer Anda (versi 3.0.0 atau lebih tinggi).
@@ -178,7 +178,7 @@ Aplikasi ini didesain agar terasa seperti produk komersial nyata (**Premium & Pr
 
 ---
 
-## 🧪 Verifikasi & Unit Testing
+## Verifikasi & Unit Testing
 
 Aplikasi ini dilengkapi dengan rangkaian pengujian widget terautomasi (`Widget Testing`) untuk memastikan stabilitas antarmuka pengguna tanpa memicu bug dependensi Firebase.
 
@@ -196,7 +196,7 @@ flutter test
 
 ---
 
-## 👨‍🎓 Penyelarasan Kriteria UAS (Evaluasi Mandiri)
+## Penyelarasan Kriteria UAS (Evaluasi Mandiri)
 
 | Kriteria Kebutuhan UAS | Status Implementasi pada FoodTrack | Lokasi Kode Sumber |
 |---|---|---|
@@ -210,4 +210,4 @@ flutter test
 
 ---
 
-> 🚀 **FoodTrack siap dipresentasikan!** Seluruh kode telah dirancang memenuhi standar aplikasi komersial berpenampilan premium, berkinerja responsif, dan siap menyabet nilai **A** dalam proyek Pemrograman Mobile Anda!
+> **FoodTrack siap dipresentasikan!** Seluruh kode telah dirancang memenuhi standar aplikasi komersial berpenampilan premium, berkinerja responsif, dan siap menyabet nilai **A** dalam proyek Pemrograman Mobile Anda!
